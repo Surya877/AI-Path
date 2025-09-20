@@ -1,0 +1,160 @@
+body {
+
+  font-family: 'Segoe UI', sans-serif;
+
+  background-color: #343541;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  margin: 0;
+
+}
+
+.chat-container {
+
+  width: 600px;
+
+  height: 90vh;
+
+  background: #202123;
+
+  border-radius: 10px;
+
+  padding: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  color: #fff;
+
+}
+
+h2 { text-align: center; margin-bottom: 10px; }
+
+#messages {
+
+  flex-grow: 1;
+
+  overflow-y: auto;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  background-color: #343541;
+
+}
+
+.message { margin: 10px 0; display: flex; flex-direction: column; }
+
+.bubble {
+
+  padding: 10px 14px;
+
+  border-radius: 12px;
+
+  max-width: 70%;
+
+  animation: fadeIn 0.3s ease-in;
+
+}
+
+.message.user .bubble {
+
+  background: #10A37F;
+
+  color: white;
+
+  align-self: flex-end;
+
+  border-bottom-right-radius: 0;
+
+}
+
+.message.bot .bubble {
+
+  background: #444654;
+
+  color: white;
+
+  align-self: flex-start;
+
+  border-bottom-left-radius: 0;
+
+}
+
+.typing { font-size: 14px; color: gray; font-style: italic; }
+
+.input-area { display: flex; margin-top: 10px; }
+
+#text-input {
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: 1px solid #555;
+
+  flex-grow: 1;
+
+  background-color: #444654;
+
+  color: white;
+
+}
+
+#send-btn, #start-btn {
+
+  padding: 10px 16px;
+
+  margin-left: 5px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: #10A37F;
+
+  color: white;
+
+  transition: 0.2s;
+
+}
+
+#send-btn:hover, #start-btn:hover { background: #0e8c6a; }
+
+#quick-replies { margin-top: 10px; text-align: center; }
+
+.qbtn {
+
+  padding: 8px 14px;
+
+  margin: 5px;
+
+  background: #444654;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 20px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.qbtn:hover { background: #565767; }
+
+@keyframes fadeIn { from {opacity:0; transform:translateY(10px);} to {opacity:1; transform:translateY(0);} }
+
